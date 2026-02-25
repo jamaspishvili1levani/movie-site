@@ -1,0 +1,219 @@
+:root {
+    --hf: #020617F2;
+    --body: #0F172A;
+    --cardbtn: #DF1A1A;
+    --cardback: #1E293B;
+    --white: #fff;
+    --sblock: #0F0F0F;
+
+}
+
+body {
+    background-color: var(--body);
+}
+
+/* Header */
+
+header {
+    padding: 22px 0;
+    background-color: var(--hf);
+}
+
+.logo-image {
+    display: flex;
+    gap: 10px;
+}
+
+.logo-text {
+    font-size: 28px;
+    color: var(--white);
+    font-weight: bold;
+}
+
+.list {
+    display: flex;
+    gap: 19px;
+    padding: 0 27px;
+
+}
+
+.list a {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--white);
+}
+
+/* Hero section */
+
+.hero {
+    margin-top: 10px;
+    position: relative;
+    height: 500px;
+    border-radius: 25px;
+    background-image: url(./photos/hero.webp);
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-text {
+    color: var(--white);
+    position: absolute;
+    left: 55px;
+    bottom: 77px;
+    padding: 24px 10px 12px 15px;
+    background-color: var(--sblock);
+    border-radius: 10px;
+    opacity: 0.5;
+}
+
+.hero-text h2,
+.hero-text span {
+    color: var(--white);
+    font-weight: bold;
+
+}
+
+.hero-text h2 {
+    font-size: 24px;
+}
+
+.hero-text span {
+    font-size: 20px;
+}
+
+/* movies card */
+
+.category {
+    margin: auto;
+    max-width: 982px;
+    margin-top: 37px;
+}
+
+.title {
+    font-weight: bold;
+    color: var(--white);
+    font-size: 24px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+}
+
+.card {
+    width: 235px;
+    background-color: var(--cardback);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.card-image {
+    position: relative;
+    background-image: url(./photos/inception.png);
+    height: 345px;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.Watch {
+    padding: 7px 12px;
+    background-color: var(--white);
+    color-scheme: var(--body);
+    border-radius: 12px;
+}
+
+.card-image:hover .overlay {
+    opacity: 1;
+}
+
+.card-text {
+    padding: 7px 33px 29px 14px;
+    color: var(--white);
+}
+
+.movies {
+    margin-top: 15px;
+    padding-bottom: 67px;
+}
+
+.btn {
+    background-color: var(--cardbtn);
+    color: var(--white);
+    border-radius: 10px;
+    border-style: none;
+    padding: 3px 12px 2px 14px;
+}
+
+.Interstellar {
+    background-image: url(./photos/interstellar.png);
+}
+
+.The-Dark-Knight {
+    background-image: url(./photos/dark.png);
+}
+
+.Fight-Club {
+    background-image: url(./photos/club.png);
+}
+
+
+.bbad {
+    background-image: url(./photos/bbad.png);
+}
+
+.got {
+    background-image: url(./photos/got.png);
+}
+
+.font {
+    font-size: 16px;
+}
+
+.Peaky {
+    background-image: url(photos/peaky.png);
+}
+
+.heist {
+    background-image: url(photos/heist.png);
+}
+
+.gladiator {
+    background-image: url(photos/gladiator.png);
+}
+
+.avatar {
+    background-image: url(photos/avatar.png);
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--hf);
+    margin-top: 146px;
+    padding: 12px 0 23px;
+}
+
+.footer {
+    max-width: 982px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer h3 {
+    color: var(--white);
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.footer span {
+    color: var(--white);
+    font-weight: 500;
+    font-size: 16px;
+}
